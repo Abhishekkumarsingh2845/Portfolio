@@ -2,11 +2,12 @@ import reactNativeIcon from "../assets/ReactNative.png";
 import reactJsIcon from "../assets/Reactjs.png";
 import homies from "../assets/homies.png";
 import iline from "../assets/iline.png";
-import bytelinkup from "../assets/b.avif";
+import eggozIcon from "../assets/eggoz-icon.png";
+import fincrifLogo from "../assets/fincrif-logo.png";
+import mobulousLogo from "../assets/mobulous-logo.png";
 import teamcomputers from "../assets/t.jpeg";
 import rkgit from "../assets/R.png";
 import archIcon from "../assets/ooo.png";
-import dataIcon from "../assets/data.png";
 import devopsIcon from "../assets/devops.png";
 import github from "../assets/github.png";
 
@@ -262,8 +263,8 @@ export const experiences = [
     {
         title: "SDE-1, React Native (iOS & Android)",
         company_name: "Eggoz • Gurugram, Haryana",
-        icon: reactNativeIcon,
-        iconBg: "#383E56",
+        icon: eggozIcon,
+        iconBg: "#ffffff",
         date: "Nov 2026 – Present",
         points: [
             "Building and scaling production React Native mobile applications across Android and iOS.",
@@ -272,8 +273,8 @@ export const experiences = [
     {
         title: "SDE, React Native (iOS & Android)",
         company_name: "FINCRIF • Noida, UP",
-        icon: dataIcon,
-        iconBg: "#1d1836",
+        icon: fincrifLogo,
+        iconBg: "#ffffff",
         date: "Mar 2026 – Nov 2026",
         points: [
             "Architected and maintained production React Native applications across Android and iOS with TypeScript, Redux Toolkit, MMKV, and offline sync.",
@@ -286,8 +287,8 @@ export const experiences = [
     {
         title: "SDE, React Native (iOS & Android)",
         company_name: "MOBULOUS TECHNOLOGY • Noida, UP",
-        icon: bytelinkup,
-        iconBg: "#383E56",
+        icon: mobulousLogo,
+        iconBg: "#ffffff",
         date: "Sept 2024 – Mar 2026",
         points: [
             "Built and shipped 4+ cross-platform apps utilizing React Native, TypeScript, Reanimated, Gesture Handler, and modular component design.",
@@ -300,7 +301,7 @@ export const experiences = [
         title: "Software Trainee",
         company_name: "TEAM COMPUTERS • New Delhi",
         icon: teamcomputers,
-        iconBg: "#E6DEDD",
+        iconBg: "#ffffff",
         date: "Feb 2023 – Dec 2023",
         points: [
             "Developed responsive React Native & React.js interfaces with reusable UI components, custom hooks, and REST API integrations.",
@@ -312,7 +313,7 @@ export const experiences = [
         title: "B.Tech, Computer Science & Engineering",
         company_name: "RAJ KUMAR GOEL INSTITUTE OF TECHNOLOGY",
         icon: rkgit,
-        iconBg: "#383E56",
+        iconBg: "#ffffff",
         date: "2019 – 2023",
         points: [
             "Bachelor of Technology in Computer Science & Engineering.",
@@ -334,8 +335,9 @@ export const projects = [
             { name: "AppsFlyer", color: "green-text-gradient" },
         ],
         stores: ["Play Store"],
-        image: "project_placeholder",
-        source_code_link: "https://play.google.com/store",
+        image: fincrifLogo,
+        isLogo: true,
+        source_code_link: "https://fincrif.com/",
     },
     {
         name: "HOMIES4U",

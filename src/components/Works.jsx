@@ -15,6 +15,7 @@ const ProjectCard = ({
     tags,
     stores,
     image,
+    isLogo,
     source_code_link,
 }) => {
     return (
@@ -34,7 +35,7 @@ const ProjectCard = ({
                             <img
                                 src={image}
                                 alt={name}
-                                className="w-full h-full object-cover rounded-2xl"
+                                className={`w-full h-full rounded-2xl ${isLogo ? "object-contain bg-white p-8" : "object-cover"}`}
                             />
                         ) : (
                             <div className="w-full h-full rounded-2xl bg-gradient-to-br from-[#1d1836] via-[#2b1f5c] to-[#915eff]/40 border border-[#915eff]/40 flex flex-col items-center justify-center p-4 text-center">

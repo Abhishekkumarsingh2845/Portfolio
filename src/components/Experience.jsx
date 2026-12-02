@@ -28,7 +28,7 @@ const ExperienceCard = ({ experience }) => {
                         <img
                             src={experience.icon}
                             alt={experience.company_name}
-                            className="w-full h-full object-cover rounded-full"
+                            className="w-full h-full object-contain rounded-full p-1"
                         />
                     ) : (
                         <span className="text-white font-bold text-[12px]">
