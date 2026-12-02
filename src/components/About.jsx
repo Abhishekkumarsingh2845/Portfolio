@@ -86,18 +86,18 @@ const ServiceCard = ({ index, title, icon }) => (
 const About = () => {
     return (
         <>
-            <div className={`${styles.padding} max-w-7xl mx-auto relative z-0`}>
+            <div id="about" className={`${styles.padding} max-w-7xl mx-auto relative z-0`}>
                 <motion.div variants={textVariant()}>
-                    <p className={styles.sectionSubText}>Introduction</p>
+                    <p className={styles.sectionSubText}>Summary</p>
                     <h2 className={styles.sectionHeadText}>Overview.</h2>
                 </motion.div>
 
                 <motion.p
                     variants={fadeIn("", "", 0.1, 1)}
-                    className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
+                    className="mt-4 text-secondary text-[17px] max-w-4xl leading-[30px]"
                 >
                     {highlightKeywords(
-                        "I am a Software Development Engineer with strong expertise in React Native, React.js, JavaScript, TypeScript, and Redux Toolkit/RTK Query. I have proven experience in building scalable mobile apps with features like real-time chat, push notifications (Firebase), payments (Razorpay), and deep linking (AppsFlyer). Let's work together to create efficient, user-friendly solutions!"
+                        "Software Development Engineer specializing in React Native, React.js, JavaScript, and TypeScript, with extensive experience shipping production Android and iOS apps. Strong command of React Native Architecture (Fabric, TurboModules, JSI, Bridge), performance optimization (virtualization, memoization, JS thread tuning), Next.js, full-stack API development, GenAI integration (RAG, MCP), and CI/CD store release pipelines."
                     )}
                 </motion.p>
 

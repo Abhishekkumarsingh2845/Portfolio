@@ -18,8 +18,8 @@ const Hero = () => {
                         Hi, I'm <span className="text-[#915eff]">Abhishek Kumar Singh</span>
                     </h1>
                     <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-                        I develop Mobile Applications, <br className="sm:block hidden" />
-                        and web applications
+                        Software Development Engineer &mdash; React Native (iOS &amp; Android), <br className="sm:block hidden" />
+                        Next.js, Full-Stack APIs &amp; GenAI Workflows
                     </p>
                 </div>
             </div>
